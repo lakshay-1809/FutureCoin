@@ -195,7 +195,7 @@ def run_model(model, scaler,usd_to_inr,SYMBOL,INTERVAL,PREDICTION_TIME):
 
 if __name__ == "__main__":
 
-    dotenv_path = os.path.join(os.path.dirname(__file__), '..', 'milestone1', '.env')
+    dotenv_path = os.path.join(os.path.dirname(__file__), '..', 'data-collection', '.env')
     load_dotenv(dotenv_path=dotenv_path)
     usd_to_inr = float(os.getenv("USD_TO_INR"))
 

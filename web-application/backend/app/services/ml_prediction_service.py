@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 
 class MLPredictionService:
     def __init__(self):
-        self.models_base_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..', 'Milestone2'))
+        self.models_base_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..', 'model-training'))
         self.usd_to_inr = 88.70  # You can make this configurable
         self.symbol_map = {
             "BTC": "BTCUSDT", "ETH": "ETHUSDT", "SOL": "SOLUSDT", 

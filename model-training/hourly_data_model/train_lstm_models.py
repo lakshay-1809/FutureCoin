@@ -264,11 +264,11 @@ class CryptoLSTMTrainer:
             
         # Create directories
         if hourly:
-            model_dir = "Milestone2/hourly_data_model"
+            model_dir = "model-training/hourly_data_model"
             model_file = f"{self.symbol}_hourly_model.keras"
             scaler_file = f"{self.symbol}_hourly_scaler.pkl"
         else:
-            model_dir = "Milestone2/daily_data_model"
+            model_dir = "model-training/daily_data_model"
             model_file = f"{self.symbol}_daily_model.keras"
             scaler_file = f"{self.symbol}_daily_scaler.pkl"
         
@@ -294,8 +294,8 @@ def create_alternative_model_files():
     
     for symbol in symbols:
         # Create directories
-        hourly_dir = "Milestone2/hourly_data_model"
-        daily_dir = "Milestone2/daily_data_model"
+        hourly_dir = "model-training/hourly_data_model"
+        daily_dir = "model-training/daily_data_model"
         os.makedirs(hourly_dir, exist_ok=True)
         os.makedirs(daily_dir, exist_ok=True)
         
@@ -337,7 +337,7 @@ def train_crypto_model(symbol='BTC', data_path=None):
     
     # Set data path
     if data_path is None:
-        data_path = f"../Milestone1/data/{symbol}_INR_hourly_data.csv"
+        data_path = f"../data-collection/data/{symbol}_INR_hourly_data.csv"
     
     # Initialize trainer
     trainer = CryptoLSTMTrainer(symbol=symbol, time_steps=30)
@@ -387,7 +387,7 @@ def main():
     successful_trainings = []
     
     for symbol in symbols:
-        data_path = f"../Milestone1/data/{symbol}_INR_hourly_data.csv"
+        data_path = f"../data-collection/data/{symbol}_INR_hourly_data.csv"
         
         # Check if data file exists
         if not os.path.exists(data_path):
@@ -407,7 +407,7 @@ def main():
     print(f"Total models: {len(successful_trainings)}")
     
     if successful_trainings:
-        print(f"\n✅ Model files created in Milestone2/hourly_data_model/")
+        print(f"\n✅ Model files created in model-training/hourly_data_model/")
         print("You can now run model.py for predictions!")
     else:
         print("❌ No models were successfully trained.")

@@ -87,4 +87,4 @@ coverage/
 
 # Backend specific
 backend/
-!Milestone3/backend/
+!web-application/backend/

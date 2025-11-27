@@ -72,6 +72,78 @@
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
   }
+
+  /* Light theme */
+  :root:not(.dark) {
+    /* Base colors */
+    --background: 0 0% 98%;
+    --foreground: 222 84% 4.9%;
+
+    /* Card and popover backgrounds */
+    --card: 0 0% 100%;
+    --card-foreground: 222 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 84% 4.9%;
+
+    /* Primary brand colors */
+    --primary: 237 92% 62%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Secondary colors */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    /* Muted colors */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 46.9%;
+
+    /* Accent colors */
+    --accent: 189 94% 55%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Destructive colors */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Success colors */
+    --success: 142 76% 45%;
+    --success-foreground: 210 40% 98%;
+
+    /* Warning colors */
+    --warning: 38 92% 50%;
+    --warning-foreground: 222 84% 4.9%;
+
+    /* Info colors */
+    --info: 189 94% 55%;
+    --info-foreground: 210 40% 98%;
+
+    /* Border and input colors */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 237 92% 62%;
+
+    /* Border radius */
+    --radius: 0.75rem;
+
+    /* Gradients - maintain same colors but adjusted for light theme */
+    --gradient-primary: linear-gradient(135deg, hsl(237 92% 62%) 0%, hsl(270 100% 70%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(189 94% 55%) 0%, hsl(237 92% 62%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 45%) 0%, hsl(158 64% 52%) 100%);
+    --gradient-danger: linear-gradient(135deg, hsl(0 72% 51%) 0%, hsl(14 80% 50%) 100%);
+
+    /* Glassmorphism effects for light theme */
+    --glass-bg: hsla(0, 0%, 100%, 0.6);
+    --glass-border: hsla(214, 32%, 91%, 0.5);
+
+    /* Shadows for light theme */
+    --shadow-glow: 0 0 40px hsl(237 92% 62% / 0.15);
+    --shadow-card: 0 10px 30px -10px hsl(214 32% 91% / 0.3);
+    --shadow-elevated: 0 20px 40px -15px hsl(214 32% 91% / 0.4);
+
+    /* Animations - same as dark theme */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
 }
 
 @layer base {

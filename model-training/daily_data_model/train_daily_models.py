@@ -221,7 +221,7 @@ def train_crypto_daily_model(symbol='BTC', data_path=None):
     
     # Set data path
     if data_path is None:
-        data_path = f"../Milestone1/data/{symbol}_INR_historical_data.csv"
+        data_path = f"../data-collection/data/{symbol}_INR_historical_data.csv"
     
     # Initialize trainer
     trainer = CryptoLSTMTrainer(symbol=symbol, time_steps=30)
@@ -262,7 +262,7 @@ def main():
     successful_trainings = []
     
     for symbol in symbols:
-        data_path = f"../Milestone1/data/{symbol}_INR_historical_data.csv"
+        data_path = f"../data-collection/data/{symbol}_INR_historical_data.csv"
         
         # Check if data file exists
         if not os.path.exists(data_path):
